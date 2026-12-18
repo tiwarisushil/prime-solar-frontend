@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#1B5218"/>
+
+  <!-- Sun rays (top-left area) -->
+  <g transform="translate(18, 14)">
+    <!-- Center sun dot -->
+    <circle cx="10" cy="10" r="3" fill="#5BBF1A"/>
+    <!-- Rays -->
+    <line x1="10" y1="2" x2="10" y2="0" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="16" y1="4" x2="18" y2="2" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18" y1="10" x2="20" y2="10" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="16" y1="16" x2="18" y2="18" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4" y1="4" x2="2" y2="2" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="2" y1="10" x2="0" y2="10" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4" y1="16" x2="2" y2="18" stroke="#5BBF1A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Solar panels (parallelogram style) -->
+  <!-- Panel 1 - top -->
+  <polygon points="28,30 42,26 46,34 32,38" fill="#5BBF1A" opacity="0.9"/>
+  <!-- Panel 2 - bottom left -->
+  <polygon points="20,38 34,34 38,42 24,46" fill="#4CAF1A" opacity="0.95"/>
+  <!-- Panel 3 - bottom right -->
+  <polygon points="32,38 46,34 50,42 36,46" fill="#5BBF1A" opacity="0.85"/>
+
+  <!-- Panel dividers/lines for detail -->
+  <line x1="35" y1="26" x2="39" y2="34" stroke="#1B5218" stroke-width="1.5"/>
+  <line x1="27" y1="34" x2="31" y2="42" stroke="#1B5218" stroke-width="1.5"/>
+  <line x1="39" y1="34" x2="43" y2="42" stroke="#1B5218" stroke-width="1.5"/>
+</svg>
